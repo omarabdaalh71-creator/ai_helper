@@ -1,0 +1,9 @@
+(function(){if(sessionStorage.pi)return;var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;z-index:99;background:#05050a;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;overflow:hidden;transition:opacity .8s";
+var st=document.createElement("style");st.textContent="@keyframes w{from{opacity:0;transform:scale(2.4);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}@keyframes fl{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}@keyframes pp{0%{transform:scale(.2) rotate(-25deg);opacity:0}70%{transform:scale(1.12) rotate(3deg)}100%{transform:none;opacity:1}}@keyframes fa{from{opacity:0}to{opacity:1}}";document.head.appendChild(st);
+o.innerHTML='<div id=ib style="padding:16px 34px;border:2px solid #ff5a1f;border-radius:30px;font-size:20px;box-shadow:0 0 28px #ff5a1f88">TAP TO START</div>';document.body.appendChild(o);
+function go(){var f=document.createElement("iframe");f.allow="autoplay";f.style.cssText="position:fixed;width:2px;height:2px;opacity:0;border:0";f.src="https://www.youtube.com/embed/1xcvWmN0Pe4?autoplay=1&start=29&playsinline=1";document.body.appendChild(f);
+o.innerHTML="";var W=["WELCOME","TO","PAPLO","AI"],row=document.createElement("div");row.style.cssText="display:flex;gap:14px;font-size:34px;font-weight:900;letter-spacing:4px;flex-wrap:wrap;justify-content:center";o.appendChild(row);
+W.forEach(function(w,i){var s=document.createElement("span");s.textContent=w;s.style.cssText="opacity:0;animation:w .45s "+(.3+i*.85)+"s forwards;"+(i>1?"color:#ff7a2f;text-shadow:0 0 18px #ff5a1f":"");row.appendChild(s)});
+
+setTimeout(function(){row.remove();PH2(o,function(){o.style.transition="opacity .8s";o.style.opacity=0;setTimeout(function(){o.remove();f.remove();sessionStorage.pi=1},900)})},4300)}
+o.onclick=go})();
